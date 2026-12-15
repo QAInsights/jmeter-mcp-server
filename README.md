@@ -4,8 +4,11 @@
 This is a Model Context Protocol (MCP) server that allows executing JMeter tests through MCP-compatible clients and analyzing test results.
 
 > [!IMPORTANT]
-> 📢 Looking for an AI Assistant inside JMeter? 🚀
-> Check out [Feather Wand](https://jmeter.ai)
+> **Working in the JMeter GUI?** The [Feather Wand plugin](https://github.com/QAInsights/jmeter-ai) has a built-in MCP server that lets your MCP client work with the test plan open in the live GUI. There's no separate server to install.
+>
+> In JMeter, choose **Run → Feather Wand MCP Server → Start server**, then click **Copy setup** to copy the configuration for your MCP client and paste it into the client.
+>
+> See the [installation quickstart](https://jmeter.ai/quickstart/) or try [Feather Wand Free chat](https://jmeter.ai/feather-wand-free/) with no API key.
 
 ![Anthropic](./images/Anthropic-MCP.png)
 ![Cursor](./images/Cursor.png)
